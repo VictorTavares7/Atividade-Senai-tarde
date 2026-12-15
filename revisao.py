@@ -1,5 +1,4 @@
 
-
 nome = "Ana"
 idade = 20
 nota = 9.8
